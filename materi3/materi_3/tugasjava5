@@ -1,0 +1,8 @@
+public class ouput {
+    Sytem.out.print("String[] args") {
+        System.out.print("Kata1");
+        System.out.println("Kata2");
+        System.out.print("Kata3");
+        System.out.print("Kata4");
+    }
+}
